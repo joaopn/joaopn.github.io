@@ -94,6 +94,14 @@ defaults:
       path: ""
     values:
       layout: page
+  - scope:             # one folder per demo, copied unchanged from the demo export
+      path: "demos"
+    values:
+      layout: demo
+  - scope:             # the demo apps are framed by their page, not pages of their own
+      path: "demos/*/app"
+    values:
+      sitemap: false
 
 # Outputting
 permalink: /:categories/:title/
