@@ -1,5 +1,6 @@
 <!doctype html>
-{%- comment -%} One demo, filling its own browser tab. demos/<slug>/ holds the export (index.md, cover, app/); /demos/ links here. {%- endcomment %}
+{%- comment -%} One demo, filling its own browser tab. demos/<slug>/ holds the export (index.md, cover, app/); /demos/ links here. The files are found by page.path: the address can differ (permalink in _config.yml). {%- endcomment %}
+{%- assign files = page.path | remove: "index.md" | prepend: "/" | relative_url %}
 <html lang="{{ site.locale | slice: 0, 2 }}">
 <head>
   <meta charset="utf-8">
@@ -11,6 +12,6 @@
   <style>html, body { margin: 0; height: 100%; background: #000; overflow: hidden; } iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }</style>
 </head>
 <body>
-  <iframe src="{{ page.url | relative_url }}{{ page.entry }}?v={{ page.version }}" title="{{ page.title | escape }}" allow="autoplay; fullscreen; gamepad" onload="this.contentWindow.focus()"></iframe>
+  <iframe src="{{ files }}{{ page.entry }}?v={{ page.version }}" title="{{ page.title | escape }}" allow="autoplay; fullscreen; gamepad" onload="this.contentWindow.focus()"></iframe>
 </body>
 </html>

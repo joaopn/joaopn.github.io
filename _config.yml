@@ -98,6 +98,11 @@ defaults:
       path: "demos"
     values:
       layout: demo
+  - scope:             # public address of a demo; its files stay in demos/<slug>/
+      path: "demos/1cm-per-internet-point/index.md"
+    values:
+      permalink: /1cm-per-internet-point/
+      redirect_from: /demos/long-way-down/
   - scope:             # the demo apps are framed by their page, not pages of their own
       path: "demos/*/app"
     values:
