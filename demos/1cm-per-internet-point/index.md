@@ -1,7 +1,7 @@
 ---
 title: "One centimeter per internet point"
 slug: long-way-down
-summary: "Videos and posts as buildings. Jump off four of them to feel how unequal attention is, then fly through a city of the 10,000 largest subreddits that can still be visited."
+summary: "Videos and posts as buildings. To understand how tall they are, you have to jump. Then explore the largest 10,000 subreddits."
 made: 2026-12-23
 packaged: 2026-12-27
 version: b4000fec6f3f
